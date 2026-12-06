@@ -1,0 +1,12 @@
+node_modules/
+engine/node_modules/
+engine/public/jobs/*
+!engine/public/jobs/.gitkeep
+engine/public/sfx/*.wav
+output/
+.cache/
+studio.config.json
+broll-library.md
+*.mp4
+*.mov
+.DS_Store
